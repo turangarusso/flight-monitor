@@ -1,1 +1,80 @@
-{}
+{
+ "hotel|tirana|2027-01-22|2027-01-25": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:10+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Artistic Tirana Guesthouse",
+   "stars": 3,
+   "rating": 4.3,
+   "reviews": 182,
+   "total_eur": 96.0,
+   "link": "http://www.tiranabnb.com/"
+  }
+ },
+ "apartment|tirana|2027-01-22|2027-01-25": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:11+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Mini-Studio Tirana",
+   "stars": 0,
+   "rating": 4.4,
+   "reviews": 39,
+   "total_eur": 75.0,
+   "link": "https://www.booking.com/hotel/al/mini-duplex-in-heart-of-the-city.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14187459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14187459_grp-3_gendate-20261128"
+  }
+ },
+ "hotel|bucarest baneasa|2027-01-30|2027-02-01": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:13+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Arc de Triomphe by CityBookings",
+   "stars": 3,
+   "rating": 4.2,
+   "reviews": 593,
+   "total_eur": 105.0,
+   "link": "https://citybookings.ro/ro/arc-de-triomphe/"
+  }
+ },
+ "apartment|bucarest baneasa|2027-01-30|2027-02-01": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:14+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "11 Baneasa Airport Apartament - One-Bedroom Apartment",
+   "stars": 0,
+   "rating": 4.719672,
+   "reviews": 122,
+   "total_eur": 136.0,
+   "link": "https://www.google.com/travel/search?q=11%20Baneasa%20Airport%20Apartament%20-%20One-Bedroom%20Apartment%20Bucarest%20Baneasa&hl=it"
+  }
+ },
+ "hotel|skopje|2027-01-15|2027-01-18": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:15+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "HOTEL \"ULTRA STAR\"",
+   "stars": 3,
+   "rating": 4.3,
+   "reviews": 254,
+   "total_eur": 90.0,
+   "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
+  }
+ },
+ "apartment|skopje|2027-01-15|2027-01-18": {
+  "searched": "2026-12-02",
+  "at": "2026-12-02T00:25:17+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Veki's house",
+   "stars": 0,
+   "rating": 4.533621,
+   "reviews": 232,
+   "total_eur": 74.0,
+   "link": "https://www.google.com/travel/search?q=Veki%27s%20house%20Skopje&hl=it"
+  }
+ }
+}
