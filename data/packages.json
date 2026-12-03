@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:25:17Z",
+ "updated": "2026-12-03T05:32:43Z",
  "packages": [
   {
    "source": "ryanair",
@@ -204,7 +204,7 @@
    "dest_city": "Malta",
    "out_date": "2027-01-08",
    "in_date": "2027-01-11",
-   "price_pp": 33.98,
+   "price_pp": 33.04,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-11&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=MLA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-08&tpEndDate=2027-01-11&tpOriginIata=NAP&tpDestinationIata=MLA",
    "out_dep": "2027-01-08T15:30:00",
    "out_arr": "2027-01-08T16:45:00",
@@ -215,25 +215,25 @@
    "flag": "🇲🇹",
    "hotel": {
     "kind": "hotel",
-    "name": "Pebbles",
-    "stars": 4,
-    "rating": 4.6,
-    "reviews": 2576,
-    "total_eur": 75.0,
-    "link": "http://pebblessanpawl.com.mt/"
+    "name": "Hotel VIU57",
+    "stars": 3,
+    "rating": 4.5,
+    "reviews": 578,
+    "total_eur": 74.0,
+    "link": "https://viu57.com/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Cosy Studio",
+    "name": "Cosy Air-conditioned Studio Marsalforn Beach",
     "stars": 0,
-    "rating": 4.718292,
-    "reviews": 41,
+    "rating": 4.6243052,
+    "reviews": 72,
     "total_eur": 114.0,
-    "link": "https://www.google.com/travel/search?q=Cosy%20Studio%20Malta&hl=it"
+    "link": "https://www.google.com/travel/search?q=Cosy%20Air-conditioned%20Studio%20Marsalforn%20Beach%20Malta&hl=it"
    },
-   "stay_found": "2026-11-21",
+   "stay_found": "2026-12-03",
    "first_found": "2026-11-21",
-   "found": "2026-11-21"
+   "found": "2026-12-03"
   },
   {
    "source": "ryanair",
@@ -909,11 +909,50 @@
    "source": "ryanair",
    "airline": "Ryanair",
    "origin": "NAP",
+   "dest": "OTP",
+   "dest_city": "Bucarest",
+   "out_date": "2027-01-29",
+   "in_date": "2027-02-01",
+   "price_pp": 54.98,
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=OTP&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=OTP",
+   "out_dep": "2027-01-29T07:00:00",
+   "out_arr": "2027-01-29T09:55:00",
+   "in_dep": "2027-02-01T06:30:00",
+   "in_arr": "2027-02-01T07:30:00",
+   "country_code": "RO",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Heights Accommodation City Center",
+    "stars": 3,
+    "rating": 4.0,
+    "reviews": 116,
+    "total_eur": 132.0,
+    "link": "https://www.heights.ro/en/"
+   },
+   "apartment": {
+    "kind": "apartment",
+    "name": "Sofi Studio Central",
+    "stars": 0,
+    "rating": 4.3,
+    "reviews": 106,
+    "total_eur": 92.0,
+    "link": "https://www.booking.com/hotel/ro/sofi-studio-central.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11166109&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11166109_grp-1_gendate-20261130"
+   },
+   "stay_found": "2026-12-03",
+   "first_found": "2026-12-03",
+   "found": "2026-12-03"
+  },
+  {
+   "source": "ryanair",
+   "airline": "Ryanair",
+   "origin": "NAP",
    "dest": "TIA",
    "dest_city": "Tirana",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 35.98,
+   "price_pp": 31.24,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=TIA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=TIA",
    "out_dep": "2027-01-29T11:15:00",
    "out_arr": "2027-01-29T12:30:00",
@@ -933,16 +972,16 @@
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Villa Miceli",
+    "name": "V-Appartment - One-Bedroom Apartment",
     "stars": 0,
-    "rating": 4.55,
-    "reviews": 123,
-    "total_eur": 63.0,
-    "link": "https://www.booking.com/hotel/al/fatbardha-miceli.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13359978&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13359978_grp-2_gendate-20261109"
+    "rating": 4.8,
+    "reviews": 16,
+    "total_eur": 70.0,
+    "link": "https://www.google.com/travel/search?q=V-Appartment%20-%20One-Bedroom%20Apartment%20Tirana&hl=it"
    },
-   "stay_found": "2026-11-13",
+   "stay_found": "2026-12-03",
    "first_found": "2026-10-26",
-   "found": "2026-11-13"
+   "found": "2026-12-03"
   },
   {
    "source": "wizzair",
