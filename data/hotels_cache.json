@@ -154,5 +154,57 @@
    "total_eur": 114.0,
    "link": "https://www.google.com/travel/search?q=Cosy%20Air-conditioned%20Studio%20Marsalforn%20Beach%20Malta&hl=it"
   }
+ },
+ "hotel|bratislava|2027-01-29|2027-02-01": {
+  "searched": "2026-12-04",
+  "at": "2026-12-04T06:22:41+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Apartments Presidential Palace",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 63,
+   "total_eur": 177.0,
+   "link": "http://apartments-presidential-palace.com.es/"
+  }
+ },
+ "apartment|bratislava|2027-01-29|2027-02-01": {
+  "searched": "2026-12-04",
+  "at": "2026-12-04T06:22:42+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Minigarsónka - One-Bedroom Apartment",
+   "stars": 0,
+   "rating": 4.3285236,
+   "reviews": 149,
+   "total_eur": 158.0,
+   "link": "https://www.google.com/travel/search?q=Minigars%C3%B3nka%20-%20One-Bedroom%20Apartment%20Bratislava&hl=it"
+  }
+ },
+ "hotel|tolosa|2027-01-30|2027-02-01": {
+  "searched": "2026-12-04",
+  "at": "2026-12-04T06:22:44+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Appart Hôtel - Residhome Toulouse Occitania",
+   "stars": 3,
+   "rating": 4.2,
+   "reviews": 1114,
+   "total_eur": 82.0,
+   "link": "https://www.myresidhome.com/toulouse/residhome-toulouse-occitania/apparthotel-residence-hoteliere.html"
+  }
+ },
+ "apartment|tolosa|2027-01-30|2027-02-01": {
+  "searched": "2026-12-04",
+  "at": "2026-12-04T06:22:45+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Charmant Studio Refait à Neuf, au Pied du Métro et du Tramway",
+   "stars": 0,
+   "rating": 4.3,
+   "reviews": 98,
+   "total_eur": 107.0,
+   "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
+  }
  }
 }
