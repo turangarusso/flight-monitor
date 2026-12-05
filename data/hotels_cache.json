@@ -206,5 +206,83 @@
    "total_eur": 107.0,
    "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
   }
+ },
+ "hotel|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:06+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Allure Boutique Hotel",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 220,
+   "total_eur": 91.0,
+   "link": "http://www.hotel-allure.al/"
+  }
+ },
+ "apartment|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:07+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Mini-Studio Tirana",
+   "stars": 0,
+   "rating": 4.4,
+   "reviews": 39,
+   "total_eur": 75.0,
+   "link": "https://www.booking.com/hotel/al/mini-duplex-in-heart-of-the-city.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14187459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14187459_grp-3_gendate-20261202"
+  }
+ },
+ "hotel|cracovia|2027-01-29|2027-02-01": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:09+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Finger Guest Rooms Krakow Apartment nearby Main Railway and Bus Station",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 84,
+   "total_eur": 106.0,
+   "link": "https://www.google.com/travel/search?q=Finger%20Guest%20Rooms%20Krakow%20Apartment%20nearby%20Main%20Railway%20and%20Bus%20Station%20Cracovia&hl=it"
+  }
+ },
+ "apartment|cracovia|2027-01-29|2027-02-01": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:11+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Fantastic Inn Kraków - B7",
+   "stars": 0,
+   "rating": 4.7,
+   "reviews": 57,
+   "total_eur": 100.0,
+   "link": "https://www.google.com/travel/search?q=Fantastic%20Inn%20Krak%C3%B3w%20-%20B7%20Cracovia&hl=it"
+  }
+ },
+ "hotel|varsavia|2027-01-08|2027-01-11": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:13+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Media Park Apartamenty",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 557,
+   "total_eur": 119.0,
+   "link": "http://apartamentymp.pl/"
+  }
+ },
+ "apartment|varsavia|2027-01-08|2027-01-11": {
+  "searched": "2026-12-05",
+  "at": "2026-12-05T14:49:14+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Fantastic Waw - KP22 Room C",
+   "stars": 0,
+   "rating": 4.3,
+   "reviews": 100,
+   "total_eur": 84.0,
+   "link": "https://www.booking.com/hotel/pl/fantastic-kp22-room-c.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11695814&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11695814_grp-2_gendate-20261202"
+  }
  }
 }
