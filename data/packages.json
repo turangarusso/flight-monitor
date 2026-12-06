@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:49:14Z",
+ "updated": "2026-12-06T14:51:52Z",
  "packages": [
   {
    "source": "ryanair",
@@ -496,9 +496,9 @@
     "total_eur": 75.0,
     "link": "https://www.booking.com/hotel/al/mini-duplex-in-heart-of-the-city.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14187459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14187459_grp-3_gendate-20261202"
    },
-   "stay_found": "2026-12-05",
+   "stay_found": "2026-12-06",
    "first_found": "2026-10-27",
-   "found": "2026-12-05"
+   "found": "2026-12-06"
   },
   {
    "source": "ryanair",
@@ -538,6 +538,37 @@
    "stay_found": "2026-11-15",
    "first_found": "2026-11-10",
    "found": "2026-11-15"
+  },
+  {
+   "source": "wizzair",
+   "airline": "Wizz Air",
+   "origin": "NAP",
+   "dest": "BCN",
+   "dest_city": "Barcellona El Prat",
+   "out_date": "2027-01-16",
+   "in_date": "2027-01-18",
+   "price_pp": 49.98,
+   "link": "https://wizzair.com/it-it/booking/select-flight/NAP/BCN/2027-01-16/2027-01-18/2/0/0/null",
+   "out_dep": "2027-01-16T06:30:00",
+   "out_arr": "2027-01-16T09:30:00",
+   "in_dep": "2027-01-18T09:25:00",
+   "in_arr": "2027-01-18T12:25:00",
+   "country_code": "ES",
+   "country_name": "Spagna",
+   "flag": "🇪🇸",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Flora Parc",
+    "stars": 3,
+    "rating": 4.2,
+    "reviews": 1467,
+    "total_eur": 143.0,
+    "link": "https://floraparc.com/"
+   },
+   "apartment": null,
+   "stay_found": "2026-12-06",
+   "first_found": "2026-12-06",
+   "found": "2026-12-06"
   },
   {
    "source": "ryanair",
@@ -1543,6 +1574,37 @@
    "stay_found": "2026-11-07",
    "first_found": "2026-11-07",
    "found": "2026-11-07"
+  },
+  {
+   "source": "wizzair",
+   "airline": "Wizz Air",
+   "origin": "NAP",
+   "dest": "CLJ",
+   "dest_city": "Cluj-Napoca",
+   "out_date": "2027-04-02",
+   "in_date": "2027-04-05",
+   "price_pp": 61.98,
+   "link": "https://wizzair.com/it-it/booking/select-flight/NAP/CLJ/2027-04-02/2027-04-05/2/0/0/null",
+   "out_dep": "2027-04-02T14:50:00",
+   "out_arr": "2027-04-02T17:50:00",
+   "in_dep": "2027-04-05T13:15:00",
+   "in_arr": "2027-04-05T16:15:00",
+   "country_code": "RO",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Mozart Apartments",
+    "stars": 3,
+    "rating": 4.7,
+    "reviews": 88,
+    "total_eur": 99.0,
+    "link": "https://www.google.com/travel/search?q=Mozart%20Apartments%20Cluj-Napoca&hl=it"
+   },
+   "apartment": null,
+   "stay_found": "2026-12-06",
+   "first_found": "2026-12-06",
+   "found": "2026-12-06"
   }
  ]
 }
