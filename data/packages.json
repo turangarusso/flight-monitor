@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:51:52Z",
+ "updated": "2026-12-07T17:31:35Z",
  "packages": [
   {
    "source": "ryanair",
@@ -430,7 +430,7 @@
    "dest_city": "Skopje",
    "out_date": "2027-01-15",
    "in_date": "2027-01-18",
-   "price_pp": 38.98,
+   "price_pp": 36.88,
    "link": "https://wizzair.com/it-it/booking/select-flight/NAP/SKP/2027-01-15/2027-01-18/2/0/0/null",
    "out_dep": "2027-01-15T14:35:00",
    "out_arr": "2027-01-15T17:35:00",
@@ -444,22 +444,22 @@
     "name": "HOTEL \"ULTRA STAR\"",
     "stars": 3,
     "rating": 4.3,
-    "reviews": 254,
+    "reviews": 255,
     "total_eur": 90.0,
     "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Veki's house",
+    "name": "Skopje Studio with Mountain view Balcony and Free Parking",
     "stars": 0,
-    "rating": 4.533621,
-    "reviews": 232,
-    "total_eur": 74.0,
-    "link": "https://www.google.com/travel/search?q=Veki%27s%20house%20Skopje&hl=it"
+    "rating": 4.6,
+    "reviews": 41,
+    "total_eur": 75.0,
+    "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261202"
    },
-   "stay_found": "2026-12-02",
+   "stay_found": "2026-12-07",
    "first_found": "2026-11-02",
-   "found": "2026-12-02"
+   "found": "2026-12-07"
   },
   {
    "source": "ryanair",
@@ -496,9 +496,9 @@
     "total_eur": 75.0,
     "link": "https://www.booking.com/hotel/al/mini-duplex-in-heart-of-the-city.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14187459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14187459_grp-3_gendate-20261202"
    },
-   "stay_found": "2026-12-06",
+   "stay_found": "2026-12-07",
    "first_found": "2026-10-27",
-   "found": "2026-12-06"
+   "found": "2026-12-07"
   },
   {
    "source": "ryanair",
@@ -1574,6 +1574,45 @@
    "stay_found": "2026-11-07",
    "first_found": "2026-11-07",
    "found": "2026-11-07"
+  },
+  {
+   "source": "wizzair",
+   "airline": "Wizz Air",
+   "origin": "NAP",
+   "dest": "BBU",
+   "dest_city": "Bucarest Baneasa",
+   "out_date": "2027-03-06",
+   "in_date": "2027-03-08",
+   "price_pp": 51.28,
+   "link": "https://wizzair.com/it-it/booking/select-flight/NAP/BBU/2027-03-06/2027-03-08/2/0/0/null",
+   "out_dep": "2027-03-06T07:20:00",
+   "out_arr": "2027-03-06T10:20:00",
+   "in_dep": "2027-03-08T10:45:00",
+   "in_arr": "2027-03-08T13:45:00",
+   "country_code": "RO",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Graffiti Hotel",
+    "stars": 3,
+    "rating": 4.1,
+    "reviews": 462,
+    "total_eur": 126.0,
+    "link": "https://www.hotelgraffiti.ro/"
+   },
+   "apartment": {
+    "kind": "apartment",
+    "name": "LEX Apartments",
+    "stars": 0,
+    "rating": 4.8,
+    "reviews": 96,
+    "total_eur": 154.0,
+    "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261202"
+   },
+   "stay_found": "2026-12-07",
+   "first_found": "2026-12-07",
+   "found": "2026-12-07"
   },
   {
    "source": "wizzair",

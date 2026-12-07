@@ -1,82 +1,4 @@
 {
- "hotel|tirana|2027-01-29|2027-02-01": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:35+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "ALBJONA GUESTHOUSE",
-   "stars": 3,
-   "rating": 4.4,
-   "reviews": 81,
-   "total_eur": 85.0,
-   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
-  }
- },
- "apartment|tirana|2027-01-29|2027-02-01": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:36+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "V-Appartment - One-Bedroom Apartment",
-   "stars": 0,
-   "rating": 4.8,
-   "reviews": 16,
-   "total_eur": 70.0,
-   "link": "https://www.google.com/travel/search?q=V-Appartment%20-%20One-Bedroom%20Apartment%20Tirana&hl=it"
-  }
- },
- "hotel|bucarest|2027-01-29|2027-02-01": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:38+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Heights Accommodation City Center",
-   "stars": 3,
-   "rating": 4.0,
-   "reviews": 116,
-   "total_eur": 132.0,
-   "link": "https://www.heights.ro/en/"
-  }
- },
- "apartment|bucarest|2027-01-29|2027-02-01": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:39+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Sofi Studio Central",
-   "stars": 0,
-   "rating": 4.3,
-   "reviews": 106,
-   "total_eur": 92.0,
-   "link": "https://www.booking.com/hotel/ro/sofi-studio-central.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11166109&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11166109_grp-1_gendate-20261130"
-  }
- },
- "hotel|malta|2027-01-08|2027-01-11": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:40+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Hotel VIU57",
-   "stars": 3,
-   "rating": 4.5,
-   "reviews": 578,
-   "total_eur": 74.0,
-   "link": "https://viu57.com/"
-  }
- },
- "apartment|malta|2027-01-08|2027-01-11": {
-  "searched": "2026-12-03",
-  "at": "2026-12-03T05:32:43+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Cosy Air-conditioned Studio Marsalforn Beach",
-   "stars": 0,
-   "rating": 4.6243052,
-   "reviews": 72,
-   "total_eur": 114.0,
-   "link": "https://www.google.com/travel/search?q=Cosy%20Air-conditioned%20Studio%20Marsalforn%20Beach%20Malta&hl=it"
-  }
- },
  "hotel|bratislava|2027-01-29|2027-02-01": {
   "searched": "2026-12-04",
   "at": "2026-12-04T06:22:41+00:00",
@@ -242,5 +164,57 @@
   "searched": "2026-12-06",
   "at": "2026-12-06T14:51:52+00:00",
   "stay": null
+ },
+ "hotel|skopje|2027-01-15|2027-01-18": {
+  "searched": "2026-12-07",
+  "at": "2026-12-07T17:31:30+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "HOTEL \"ULTRA STAR\"",
+   "stars": 3,
+   "rating": 4.3,
+   "reviews": 255,
+   "total_eur": 90.0,
+   "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
+  }
+ },
+ "apartment|skopje|2027-01-15|2027-01-18": {
+  "searched": "2026-12-07",
+  "at": "2026-12-07T17:31:31+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Skopje Studio with Mountain view Balcony and Free Parking",
+   "stars": 0,
+   "rating": 4.6,
+   "reviews": 41,
+   "total_eur": 75.0,
+   "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261202"
+  }
+ },
+ "hotel|bucarest baneasa|2027-03-06|2027-03-08": {
+  "searched": "2026-12-07",
+  "at": "2026-12-07T17:31:33+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Graffiti Hotel",
+   "stars": 3,
+   "rating": 4.1,
+   "reviews": 462,
+   "total_eur": 126.0,
+   "link": "https://www.hotelgraffiti.ro/"
+  }
+ },
+ "apartment|bucarest baneasa|2027-03-06|2027-03-08": {
+  "searched": "2026-12-07",
+  "at": "2026-12-07T17:31:34+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "LEX Apartments",
+   "stars": 0,
+   "rating": 4.8,
+   "reviews": 96,
+   "total_eur": 154.0,
+   "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261202"
+  }
  }
 }
