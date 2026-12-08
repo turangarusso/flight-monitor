@@ -1,56 +1,4 @@
 {
- "hotel|bratislava|2027-01-29|2027-02-01": {
-  "searched": "2026-12-04",
-  "at": "2026-12-04T06:22:41+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Apartments Presidential Palace",
-   "stars": 3,
-   "rating": 4.0,
-   "reviews": 63,
-   "total_eur": 177.0,
-   "link": "http://apartments-presidential-palace.com.es/"
-  }
- },
- "apartment|bratislava|2027-01-29|2027-02-01": {
-  "searched": "2026-12-04",
-  "at": "2026-12-04T06:22:42+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Minigarsónka - One-Bedroom Apartment",
-   "stars": 0,
-   "rating": 4.3285236,
-   "reviews": 149,
-   "total_eur": 158.0,
-   "link": "https://www.google.com/travel/search?q=Minigars%C3%B3nka%20-%20One-Bedroom%20Apartment%20Bratislava&hl=it"
-  }
- },
- "hotel|tolosa|2027-01-30|2027-02-01": {
-  "searched": "2026-12-04",
-  "at": "2026-12-04T06:22:44+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Appart Hôtel - Residhome Toulouse Occitania",
-   "stars": 3,
-   "rating": 4.2,
-   "reviews": 1114,
-   "total_eur": 82.0,
-   "link": "https://www.myresidhome.com/toulouse/residhome-toulouse-occitania/apparthotel-residence-hoteliere.html"
-  }
- },
- "apartment|tolosa|2027-01-30|2027-02-01": {
-  "searched": "2026-12-04",
-  "at": "2026-12-04T06:22:45+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Charmant Studio Refait à Neuf, au Pied du Métro et du Tramway",
-   "stars": 0,
-   "rating": 4.3,
-   "reviews": 98,
-   "total_eur": 107.0,
-   "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
-  }
- },
  "hotel|tirana|2027-01-15|2027-01-18": {
   "searched": "2026-12-05",
   "at": "2026-12-05T14:49:06+00:00",
@@ -215,6 +163,32 @@
    "reviews": 96,
    "total_eur": 154.0,
    "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261202"
+  }
+ },
+ "hotel|katowice|2027-02-12|2027-02-15": {
+  "searched": "2026-12-08",
+  "at": "2026-12-08T17:25:20+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Campanile Katowice",
+   "stars": 3,
+   "rating": 4.1,
+   "reviews": 1648,
+   "total_eur": 122.0,
+   "link": "https://katowice.campanile.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google"
+  }
+ },
+ "apartment|katowice|2027-02-12|2027-02-15": {
+  "searched": "2026-12-08",
+  "at": "2026-12-08T17:25:21+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Przytulne Studio 5 z parkingiem",
+   "stars": 0,
+   "rating": 4.65,
+   "reviews": 207,
+   "total_eur": 100.0,
+   "link": "https://www.booking.com/hotel/pl/przytulne-studio-z-parkingiem.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11401464&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11401464_grp-0_gendate-20261204"
   }
  }
 }
