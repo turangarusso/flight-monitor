@@ -1,82 +1,4 @@
 {
- "hotel|tirana|2027-01-15|2027-01-18": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:06+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Allure Boutique Hotel",
-   "stars": 4,
-   "rating": 4.3,
-   "reviews": 220,
-   "total_eur": 91.0,
-   "link": "http://www.hotel-allure.al/"
-  }
- },
- "apartment|tirana|2027-01-15|2027-01-18": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:07+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Mini-Studio Tirana",
-   "stars": 0,
-   "rating": 4.4,
-   "reviews": 39,
-   "total_eur": 75.0,
-   "link": "https://www.booking.com/hotel/al/mini-duplex-in-heart-of-the-city.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14187459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14187459_grp-3_gendate-20261202"
-  }
- },
- "hotel|cracovia|2027-01-29|2027-02-01": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:09+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Finger Guest Rooms Krakow Apartment nearby Main Railway and Bus Station",
-   "stars": 3,
-   "rating": 4.0,
-   "reviews": 84,
-   "total_eur": 106.0,
-   "link": "https://www.google.com/travel/search?q=Finger%20Guest%20Rooms%20Krakow%20Apartment%20nearby%20Main%20Railway%20and%20Bus%20Station%20Cracovia&hl=it"
-  }
- },
- "apartment|cracovia|2027-01-29|2027-02-01": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:11+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Fantastic Inn Kraków - B7",
-   "stars": 0,
-   "rating": 4.7,
-   "reviews": 57,
-   "total_eur": 100.0,
-   "link": "https://www.google.com/travel/search?q=Fantastic%20Inn%20Krak%C3%B3w%20-%20B7%20Cracovia&hl=it"
-  }
- },
- "hotel|varsavia|2027-01-08|2027-01-11": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:13+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Media Park Apartamenty",
-   "stars": 4,
-   "rating": 4.3,
-   "reviews": 557,
-   "total_eur": 119.0,
-   "link": "http://apartamentymp.pl/"
-  }
- },
- "apartment|varsavia|2027-01-08|2027-01-11": {
-  "searched": "2026-12-05",
-  "at": "2026-12-05T14:49:14+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Fantastic Waw - KP22 Room C",
-   "stars": 0,
-   "rating": 4.3,
-   "reviews": 100,
-   "total_eur": 84.0,
-   "link": "https://www.booking.com/hotel/pl/fantastic-kp22-room-c.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11695814&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11695814_grp-2_gendate-20261202"
-  }
- },
  "hotel|cluj-napoca|2027-04-02|2027-04-05": {
   "searched": "2026-12-06",
   "at": "2026-12-06T14:51:46+00:00",
@@ -189,6 +111,84 @@
    "reviews": 207,
    "total_eur": 100.0,
    "link": "https://www.booking.com/hotel/pl/przytulne-studio-z-parkingiem.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11401464&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11401464_grp-0_gendate-20261204"
+  }
+ },
+ "hotel|tirana|2027-01-29|2027-02-01": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:42+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "ALBJONA GUESTHOUSE",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 81,
+   "total_eur": 85.0,
+   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
+  }
+ },
+ "apartment|tirana|2027-01-29|2027-02-01": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:43+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "V-Appartment - One-Bedroom Apartment",
+   "stars": 0,
+   "rating": 4.8,
+   "reviews": 16,
+   "total_eur": 70.0,
+   "link": "https://www.google.com/travel/search?q=V-Appartment%20-%20One-Bedroom%20Apartment%20Tirana&hl=it"
+  }
+ },
+ "hotel|bucarest baneasa|2027-03-20|2027-03-22": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:45+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "AZZA Aparthotel – Apartamente Dorobanti",
+   "stars": 5,
+   "rating": 4.1,
+   "reviews": 79,
+   "total_eur": 122.0,
+   "link": "http://azza-aparthotel.com.es/"
+  }
+ },
+ "apartment|bucarest baneasa|2027-03-20|2027-03-22": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:46+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "LEX Apartments",
+   "stars": 0,
+   "rating": 4.8,
+   "reviews": 96,
+   "total_eur": 154.0,
+   "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261205"
+  }
+ },
+ "hotel|malta|2027-01-15|2027-01-18": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:49+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Hotel VIU57",
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 579,
+   "total_eur": 74.0,
+   "link": "https://viu57.com/"
+  }
+ },
+ "apartment|malta|2027-01-15|2027-01-18": {
+  "searched": "2026-12-09",
+  "at": "2026-12-09T19:26:51+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Guesthouse No. 48",
+   "stars": 0,
+   "rating": 5.0,
+   "reviews": 16,
+   "total_eur": 127.0,
+   "link": "https://www.google.com/travel/search?q=Guesthouse%20No.%2048%20Malta&hl=it"
   }
  }
 }
