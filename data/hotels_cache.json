@@ -1,40 +1,4 @@
 {
- "hotel|cluj-napoca|2027-04-02|2027-04-05": {
-  "searched": "2026-12-06",
-  "at": "2026-12-06T14:51:46+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Mozart Apartments",
-   "stars": 3,
-   "rating": 4.7,
-   "reviews": 88,
-   "total_eur": 99.0,
-   "link": "https://www.google.com/travel/search?q=Mozart%20Apartments%20Cluj-Napoca&hl=it"
-  }
- },
- "apartment|cluj-napoca|2027-04-02|2027-04-05": {
-  "searched": "2026-12-06",
-  "at": "2026-12-06T14:51:49+00:00",
-  "stay": null
- },
- "hotel|barcellona el prat|2027-01-16|2027-01-18": {
-  "searched": "2026-12-06",
-  "at": "2026-12-06T14:51:51+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Flora Parc",
-   "stars": 3,
-   "rating": 4.2,
-   "reviews": 1467,
-   "total_eur": 143.0,
-   "link": "https://floraparc.com/"
-  }
- },
- "apartment|barcellona el prat|2027-01-16|2027-01-18": {
-  "searched": "2026-12-06",
-  "at": "2026-12-06T14:51:52+00:00",
-  "stay": null
- },
  "hotel|skopje|2027-01-15|2027-01-18": {
   "searched": "2026-12-07",
   "at": "2026-12-07T17:31:30+00:00",
@@ -190,5 +154,49 @@
    "total_eur": 127.0,
    "link": "https://www.google.com/travel/search?q=Guesthouse%20No.%2048%20Malta&hl=it"
   }
+ },
+ "hotel|bucarest henri coandă|2027-03-06|2027-03-08": {
+  "searched": "2026-12-10",
+  "at": "2026-12-10T21:20:46+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Vienna House Easy by Wyndham Airport Bucharest",
+   "stars": 4,
+   "rating": 4.4,
+   "reviews": 2703,
+   "total_eur": 133.0,
+   "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
+  }
+ },
+ "apartment|bucarest henri coandă|2027-03-06|2027-03-08": {
+  "searched": "2026-12-10",
+  "at": "2026-12-10T21:20:47+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Tom House",
+   "stars": 0,
+   "rating": 4.6,
+   "reviews": 77,
+   "total_eur": 74.0,
+   "link": "https://www.booking.com/hotel/ro/tom-house-ilfov.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-15197712&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-15197712_grp-0_gendate-20261207"
+  }
+ },
+ "hotel|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-10",
+  "at": "2026-12-10T21:20:48+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Appart Hôtel - Residhome Toulouse Occitania",
+   "stars": 3,
+   "rating": 4.2,
+   "reviews": 1114,
+   "total_eur": 148.0,
+   "link": "https://www.myresidhome.com/toulouse/residhome-toulouse-occitania/apparthotel-residence-hoteliere.html"
+  }
+ },
+ "apartment|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-10",
+  "at": "2026-12-10T21:20:49+00:00",
+  "stay": null
  }
 }
