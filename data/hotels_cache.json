@@ -1,56 +1,4 @@
 {
- "hotel|skopje|2027-01-15|2027-01-18": {
-  "searched": "2026-12-07",
-  "at": "2026-12-07T17:31:30+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "HOTEL \"ULTRA STAR\"",
-   "stars": 3,
-   "rating": 4.3,
-   "reviews": 255,
-   "total_eur": 90.0,
-   "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
-  }
- },
- "apartment|skopje|2027-01-15|2027-01-18": {
-  "searched": "2026-12-07",
-  "at": "2026-12-07T17:31:31+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Skopje Studio with Mountain view Balcony and Free Parking",
-   "stars": 0,
-   "rating": 4.6,
-   "reviews": 41,
-   "total_eur": 75.0,
-   "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261202"
-  }
- },
- "hotel|bucarest baneasa|2027-03-06|2027-03-08": {
-  "searched": "2026-12-07",
-  "at": "2026-12-07T17:31:33+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Graffiti Hotel",
-   "stars": 3,
-   "rating": 4.1,
-   "reviews": 462,
-   "total_eur": 126.0,
-   "link": "https://www.hotelgraffiti.ro/"
-  }
- },
- "apartment|bucarest baneasa|2027-03-06|2027-03-08": {
-  "searched": "2026-12-07",
-  "at": "2026-12-07T17:31:34+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "LEX Apartments",
-   "stars": 0,
-   "rating": 4.8,
-   "reviews": 96,
-   "total_eur": 154.0,
-   "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261202"
-  }
- },
  "hotel|katowice|2027-02-12|2027-02-15": {
   "searched": "2026-12-08",
   "at": "2026-12-08T17:25:20+00:00",
@@ -198,5 +146,83 @@
   "searched": "2026-12-10",
   "at": "2026-12-10T21:20:49+00:00",
   "stay": null
+ },
+ "hotel|malta|2027-01-08|2027-01-11": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:25:54+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Hotel VIU57",
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 581,
+   "total_eur": 74.0,
+   "link": "https://viu57.com/"
+  }
+ },
+ "apartment|malta|2027-01-08|2027-01-11": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:25:56+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Guesthouse No. 48",
+   "stars": 0,
+   "rating": 5.0,
+   "reviews": 16,
+   "total_eur": 123.0,
+   "link": "https://www.google.com/travel/search?q=Guesthouse%20No.%2048%20Malta&hl=it"
+  }
+ },
+ "hotel|bratislava|2027-01-29|2027-02-01": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:25:57+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Apartments Presidential Palace",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 63,
+   "total_eur": 177.0,
+   "link": "http://apartments-presidential-palace.com.es/"
+  }
+ },
+ "apartment|bratislava|2027-01-29|2027-02-01": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:25:58+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "WHITE APARTMENT, Kraskova 2, BRATISLAVA",
+   "stars": 0,
+   "rating": 4.55,
+   "reviews": 16,
+   "total_eur": 159.0,
+   "link": "https://www.google.com/travel/search?q=WHITE%20APARTMENT%2C%20Kraskova%202%2C%20BRATISLAVA%20Bratislava&hl=it"
+  }
+ },
+ "hotel|varsavia|2027-01-15|2027-01-18": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:25:59+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Apart Rooms Marszalkowska by Warsaw Residence Group Hotel Warszawa",
+   "stars": 3,
+   "rating": 4.1,
+   "reviews": 84,
+   "total_eur": 118.0,
+   "link": "https://www.google.com/travel/search?q=Apart%20Rooms%20Marszalkowska%20by%20Warsaw%20Residence%20Group%20Hotel%20Warszawa%20Varsavia&hl=it"
+  }
+ },
+ "apartment|varsavia|2027-01-15|2027-01-18": {
+  "searched": "2026-12-11",
+  "at": "2026-12-11T22:26:01+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Fantastic Waw - KP22 Room C",
+   "stars": 0,
+   "rating": 4.3,
+   "reviews": 101,
+   "total_eur": 83.0,
+   "link": "https://www.booking.com/hotel/pl/fantastic-kp22-room-c.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11695814&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11695814_grp-2_gendate-20261208"
+  }
  }
 }
