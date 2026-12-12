@@ -1,30 +1,4 @@
 {
- "hotel|katowice|2027-02-12|2027-02-15": {
-  "searched": "2026-12-08",
-  "at": "2026-12-08T17:25:20+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Campanile Katowice",
-   "stars": 3,
-   "rating": 4.1,
-   "reviews": 1648,
-   "total_eur": 122.0,
-   "link": "https://katowice.campanile.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google"
-  }
- },
- "apartment|katowice|2027-02-12|2027-02-15": {
-  "searched": "2026-12-08",
-  "at": "2026-12-08T17:25:21+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Przytulne Studio 5 z parkingiem",
-   "stars": 0,
-   "rating": 4.65,
-   "reviews": 207,
-   "total_eur": 100.0,
-   "link": "https://www.booking.com/hotel/pl/przytulne-studio-z-parkingiem.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11401464&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11401464_grp-0_gendate-20261204"
-  }
- },
  "hotel|tirana|2027-01-29|2027-02-01": {
   "searched": "2026-12-09",
   "at": "2026-12-09T19:26:42+00:00",
