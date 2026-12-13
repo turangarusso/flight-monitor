@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:13:05Z",
+ "updated": "2026-12-13T20:22:47Z",
  "packages": [
   {
    "source": "ryanair",
@@ -444,22 +444,22 @@
     "name": "Hotel VIU57",
     "stars": 3,
     "rating": 4.5,
-    "reviews": 579,
+    "reviews": 581,
     "total_eur": 74.0,
     "link": "https://viu57.com/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Guesthouse No. 48",
+    "name": "Your Basic Lodging Gozo",
     "stars": 0,
-    "rating": 5.0,
+    "rating": 4.95,
     "reviews": 16,
-    "total_eur": 127.0,
-    "link": "https://www.google.com/travel/search?q=Guesthouse%20No.%2048%20Malta&hl=it"
+    "total_eur": 107.0,
+    "link": "https://www.google.com/travel/search?q=Your%20Basic%20Lodging%20Gozo%20Malta&hl=it"
    },
-   "stay_found": "2026-12-12",
+   "stay_found": "2026-12-13",
    "first_found": "2026-12-09",
-   "found": "2026-12-12"
+   "found": "2026-12-13"
   },
   {
    "source": "wizzair",
@@ -944,7 +944,7 @@
    "dest_city": "Cracovia",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 62.98,
+   "price_pp": 55.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=KRK&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=KRK",
    "out_dep": "2027-01-29T15:25:00",
    "out_arr": "2027-01-29T17:25:00",
@@ -955,25 +955,25 @@
    "flag": "🇵🇱",
    "hotel": {
     "kind": "hotel",
-    "name": "Finger Guest Rooms Krakow Apartment nearby Main Railway and Bus Station",
+    "name": "Hotel ..",
     "stars": 3,
-    "rating": 4.0,
-    "reviews": 84,
-    "total_eur": 106.0,
-    "link": "https://www.google.com/travel/search?q=Finger%20Guest%20Rooms%20Krakow%20Apartment%20nearby%20Main%20Railway%20and%20Bus%20Station%20Cracovia&hl=it"
+    "rating": 4.3,
+    "reviews": 542,
+    "total_eur": 119.0,
+    "link": "http://kosmopolita.com.pl/"
    },
    "apartment": {
     "kind": "apartment",
     "name": "Fantastic Inn Kraków - B7",
     "stars": 0,
-    "rating": 4.7,
-    "reviews": 57,
-    "total_eur": 100.0,
+    "rating": 4.562295,
+    "reviews": 61,
+    "total_eur": 99.0,
     "link": "https://www.google.com/travel/search?q=Fantastic%20Inn%20Krak%C3%B3w%20-%20B7%20Cracovia&hl=it"
    },
-   "stay_found": "2026-12-05",
+   "stay_found": "2026-12-13",
    "first_found": "2026-12-05",
-   "found": "2026-12-05"
+   "found": "2026-12-13"
   },
   {
    "source": "ryanair",
@@ -1496,6 +1496,37 @@
    "stay_found": "2026-11-01",
    "first_found": "2026-11-01",
    "found": "2026-11-01"
+  },
+  {
+   "source": "ryanair",
+   "airline": "Ryanair",
+   "origin": "NAP",
+   "dest": "BCN",
+   "dest_city": "Barcellona",
+   "out_date": "2027-02-19",
+   "in_date": "2027-02-22",
+   "price_pp": 42.38,
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-19&dateIn=2027-02-22&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=BCN&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-02-19&tpEndDate=2027-02-22&tpOriginIata=NAP&tpDestinationIata=BCN",
+   "out_dep": "2027-02-19T21:50:00",
+   "out_arr": "2027-02-19T23:50:00",
+   "in_dep": "2027-02-22T08:40:00",
+   "in_arr": "2027-02-22T10:40:00",
+   "country_code": "ES",
+   "country_name": "Spagna",
+   "flag": "🇪🇸",
+   "hotel": null,
+   "apartment": {
+    "kind": "apartment",
+    "name": "Double room",
+    "stars": 0,
+    "rating": 4.4,
+    "reviews": 101,
+    "total_eur": 243.0,
+    "link": "https://beds24.com/booking.php?propid=251661&sr1-best=1&apisource=58&referer=googlehpa"
+   },
+   "stay_found": "2026-12-13",
+   "first_found": "2026-12-13",
+   "found": "2026-12-13"
   },
   {
    "source": "wizzair",
