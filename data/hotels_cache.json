@@ -1,48 +1,4 @@
 {
- "hotel|bucarest henri coandă|2027-03-06|2027-03-08": {
-  "searched": "2026-12-10",
-  "at": "2026-12-10T21:20:46+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Vienna House Easy by Wyndham Airport Bucharest",
-   "stars": 4,
-   "rating": 4.4,
-   "reviews": 2703,
-   "total_eur": 133.0,
-   "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
-  }
- },
- "apartment|bucarest henri coandă|2027-03-06|2027-03-08": {
-  "searched": "2026-12-10",
-  "at": "2026-12-10T21:20:47+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Tom House",
-   "stars": 0,
-   "rating": 4.6,
-   "reviews": 77,
-   "total_eur": 74.0,
-   "link": "https://www.booking.com/hotel/ro/tom-house-ilfov.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-15197712&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-15197712_grp-0_gendate-20261207"
-  }
- },
- "hotel|tolosa|2027-01-22|2027-01-25": {
-  "searched": "2026-12-10",
-  "at": "2026-12-10T21:20:48+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Appart Hôtel - Residhome Toulouse Occitania",
-   "stars": 3,
-   "rating": 4.2,
-   "reviews": 1114,
-   "total_eur": 148.0,
-   "link": "https://www.myresidhome.com/toulouse/residhome-toulouse-occitania/apparthotel-residence-hoteliere.html"
-  }
- },
- "apartment|tolosa|2027-01-22|2027-01-25": {
-  "searched": "2026-12-10",
-  "at": "2026-12-10T21:20:49+00:00",
-  "stay": null
- },
  "hotel|malta|2027-01-08|2027-01-11": {
   "searched": "2026-12-11",
   "at": "2026-12-11T22:25:54+00:00",
@@ -189,6 +145,58 @@
    "reviews": 101,
    "total_eur": 243.0,
    "link": "https://beds24.com/booking.php?propid=251661&sr1-best=1&apisource=58&referer=googlehpa"
+  }
+ },
+ "hotel|malaga|2027-01-22|2027-01-25": {
+  "searched": "2026-12-14",
+  "at": "2026-12-14T23:11:22+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "BLUESEA Calabahía",
+   "stars": 4,
+   "rating": 4.0,
+   "reviews": 1801,
+   "total_eur": 104.0,
+   "link": "https://www.blueseahotels.com/hoteles/costa-del-sol/rincon-de-la-victoria/bluesea-calabahia/?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=BLUESEACalaBahia"
+  }
+ },
+ "apartment|malaga|2027-01-22|2027-01-25": {
+  "searched": "2026-12-14",
+  "at": "2026-12-14T23:11:23+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Málaga Lodge Guesthouse",
+   "stars": 0,
+   "rating": 4.3236165,
+   "reviews": 636,
+   "total_eur": 150.0,
+   "link": "https://www.google.com/travel/search?q=M%C3%A1laga%20Lodge%20Guesthouse%20Malaga&hl=it"
+  }
+ },
+ "hotel|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2026-12-14",
+  "at": "2026-12-14T23:11:25+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Mozart Apartments",
+   "stars": 3,
+   "rating": 4.7,
+   "reviews": 88,
+   "total_eur": 99.0,
+   "link": "https://www.google.com/travel/search?q=Mozart%20Apartments%20Cluj-Napoca&hl=it"
+  }
+ },
+ "apartment|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2026-12-14",
+  "at": "2026-12-14T23:11:27+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Central Nook With Stadium Vista",
+   "stars": 0,
+   "rating": 4.5,
+   "reviews": 57,
+   "total_eur": 90.0,
+   "link": "https://www.booking.com/hotel/ro/central-nook-with-stadium-vista.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10482910&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10482910_grp-2_gendate-20261209"
   }
  }
 }
