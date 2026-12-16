@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:11:27Z",
+ "updated": "2026-12-16T01:51:41Z",
  "packages": [
   {
    "source": "ryanair",
@@ -469,7 +469,7 @@
    "dest_city": "Skopje",
    "out_date": "2027-01-15",
    "in_date": "2027-01-18",
-   "price_pp": 35.83,
+   "price_pp": 34.78,
    "link": "https://wizzair.com/it-it/booking/select-flight/NAP/SKP/2027-01-15/2027-01-18/2/0/0/null",
    "out_dep": "2027-01-15T14:35:00",
    "out_arr": "2027-01-15T17:35:00",
@@ -494,11 +494,11 @@
     "rating": 4.6,
     "reviews": 41,
     "total_eur": 75.0,
-    "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261202"
+    "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261212"
    },
-   "stay_found": "2026-12-08",
+   "stay_found": "2026-12-16",
    "first_found": "2026-11-02",
-   "found": "2026-12-08"
+   "found": "2026-12-16"
   },
   {
    "source": "ryanair",
@@ -1061,7 +1061,7 @@
    "dest_city": "Malta",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 40.98,
+   "price_pp": 29.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=MLA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=MLA",
    "out_dep": "2027-01-29T15:30:00",
    "out_arr": "2027-01-29T16:45:00",
@@ -1072,25 +1072,25 @@
    "flag": "🇲🇹",
    "hotel": {
     "kind": "hotel",
-    "name": "BLOCK Hotel Gozo Malta",
+    "name": "Hotel VIU57",
     "stars": 3,
     "rating": 4.5,
-    "reviews": 273,
-    "total_eur": 82.0,
-    "link": "https://www.blockgozo.com/"
+    "reviews": 581,
+    "total_eur": 74.0,
+    "link": "https://viu57.com/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Birgu Tower - Studio",
+    "name": "Your Basic Lodging Gozo",
     "stars": 0,
-    "rating": 5.0,
-    "reviews": 16,
-    "total_eur": 129.0,
-    "link": "https://www.google.com/travel/search?q=Birgu%20Tower%20-%20Studio%20Malta&hl=it"
+    "rating": 4.425301,
+    "reviews": 83,
+    "total_eur": 113.0,
+    "link": "https://www.google.com/travel/search?q=Your%20Basic%20Lodging%20Gozo%20Malta&hl=it"
    },
-   "stay_found": "2026-11-14",
+   "stay_found": "2026-12-16",
    "first_found": "2026-11-14",
-   "found": "2026-11-14"
+   "found": "2026-12-16"
   },
   {
    "source": "wizzair",
@@ -1714,6 +1714,45 @@
    "stay_found": "2026-11-07",
    "first_found": "2026-11-07",
    "found": "2026-11-07"
+  },
+  {
+   "source": "ryanair",
+   "airline": "Ryanair",
+   "origin": "NAP",
+   "dest": "KTW",
+   "dest_city": "Katowice",
+   "out_date": "2027-03-05",
+   "in_date": "2027-03-08",
+   "price_pp": 58.98,
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=2027-03-08&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=KTW&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-03-05&tpEndDate=2027-03-08&tpOriginIata=NAP&tpDestinationIata=KTW",
+   "out_dep": "2027-03-05T20:50:00",
+   "out_arr": "2027-03-05T22:55:00",
+   "in_dep": "2027-03-08T12:50:00",
+   "in_arr": "2027-03-08T14:55:00",
+   "country_code": "PL",
+   "country_name": "Polonia",
+   "flag": "🇵🇱",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Campanile Katowice",
+    "stars": 3,
+    "rating": 4.1,
+    "reviews": 1651,
+    "total_eur": 155.0,
+    "link": "https://katowice.campanile.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google"
+   },
+   "apartment": {
+    "kind": "apartment",
+    "name": "Irys 1",
+    "stars": 0,
+    "rating": 4.5,
+    "reviews": 16,
+    "total_eur": 114.0,
+    "link": "https://www.google.com/travel/search?q=Irys%201%20Katowice&hl=it"
+   },
+   "stay_found": "2026-12-16",
+   "first_found": "2026-12-16",
+   "found": "2026-12-16"
   },
   {
    "source": "wizzair",
