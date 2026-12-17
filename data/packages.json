@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:18:57Z",
+ "updated": "2026-12-17T11:59:56Z",
  "packages": [
   {
    "source": "ryanair",
@@ -208,8 +208,8 @@
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-11&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=MLA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-08&tpEndDate=2027-01-11&tpOriginIata=NAP&tpDestinationIata=MLA",
    "out_dep": "2027-01-08T15:30:00",
    "out_arr": "2027-01-08T16:45:00",
-   "in_dep": "2027-01-11T16:25:00",
-   "in_arr": "2027-01-11T17:40:00",
+   "in_dep": "2027-01-11T06:55:00",
+   "in_arr": "2027-01-11T08:10:00",
    "country_code": "MT",
    "country_name": "Malta",
    "flag": "🇲🇹",
@@ -231,9 +231,9 @@
     "total_eur": 124.0,
     "link": "https://www.google.com/travel/search?q=Guesthouse%20No.%2048%20Malta&hl=it"
    },
-   "stay_found": "2026-12-16",
+   "stay_found": "2026-12-17",
    "first_found": "2026-11-21",
-   "found": "2026-12-16"
+   "found": "2026-12-17"
   },
   {
    "source": "ryanair",
@@ -835,7 +835,7 @@
    "dest_city": "Tolosa",
    "out_date": "2027-01-22",
    "in_date": "2027-01-25",
-   "price_pp": 33.48,
+   "price_pp": 37.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-25&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=TLS&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-22&tpEndDate=2027-01-25&tpOriginIata=NAP&tpDestinationIata=TLS",
    "out_dep": "2027-01-22T08:25:00",
    "out_arr": "2027-01-22T10:30:00",
@@ -846,17 +846,25 @@
    "flag": "🇫🇷",
    "hotel": {
     "kind": "hotel",
-    "name": "Appart Hôtel - Residhome Toulouse Occitania",
+    "name": "B&B HOTEL Toulouse Université",
     "stars": 3,
-    "rating": 4.2,
-    "reviews": 1114,
-    "total_eur": 148.0,
-    "link": "https://www.myresidhome.com/toulouse/residhome-toulouse-occitania/apparthotel-residence-hoteliere.html"
+    "rating": 4.0,
+    "reviews": 1078,
+    "total_eur": 145.0,
+    "link": "https://www.hotel-bb.com/fr/hotel/toulouse-universite?utm_source=googlemaps&utm_medium=fichehotel&utm_campaign=yext"
    },
-   "apartment": null,
-   "stay_found": "2026-12-10",
+   "apartment": {
+    "kind": "apartment",
+    "name": "Charmant Studio Refait à Neuf, au Pied du Métro et du Tramway",
+    "stars": 0,
+    "rating": 4.3,
+    "reviews": 98,
+    "total_eur": 140.0,
+    "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
+   },
+   "stay_found": "2026-12-17",
    "first_found": "2026-12-10",
-   "found": "2026-12-10"
+   "found": "2026-12-17"
   },
   {
    "source": "ryanair",
@@ -1987,6 +1995,37 @@
    "stay_found": "2026-12-14",
    "first_found": "2026-12-06",
    "found": "2026-12-14"
+  },
+  {
+   "source": "wizzair",
+   "airline": "Wizz Air",
+   "origin": "NAP",
+   "dest": "OTP",
+   "dest_city": "Bucarest Henri Coandă",
+   "out_date": "2027-04-09",
+   "in_date": "2027-04-12",
+   "price_pp": 49.98,
+   "link": "https://wizzair.com/it-it/booking/select-flight/NAP/OTP/2027-04-09/2027-04-12/2/0/0/null",
+   "out_dep": "2027-04-09T06:40:00",
+   "out_arr": "2027-04-09T09:40:00",
+   "in_dep": "2027-04-12T10:10:00",
+   "in_arr": "2027-04-12T13:10:00",
+   "country_code": "RO",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Vienna House Easy by Wyndham Airport Bucharest",
+    "stars": 4,
+    "rating": 4.4,
+    "reviews": 2703,
+    "total_eur": 197.0,
+    "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
+   },
+   "apartment": null,
+   "stay_found": "2026-12-17",
+   "first_found": "2026-12-17",
+   "found": "2026-12-17"
   }
  ]
 }

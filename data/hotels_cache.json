@@ -1,74 +1,4 @@
 {
- "hotel|malta|2027-01-15|2027-01-18": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:34+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Hotel VIU57",
-   "stars": 3,
-   "rating": 4.5,
-   "reviews": 581,
-   "total_eur": 74.0,
-   "link": "https://viu57.com/"
-  }
- },
- "apartment|malta|2027-01-15|2027-01-18": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:36+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Your Basic Lodging Gozo",
-   "stars": 0,
-   "rating": 4.95,
-   "reviews": 16,
-   "total_eur": 107.0,
-   "link": "https://www.google.com/travel/search?q=Your%20Basic%20Lodging%20Gozo%20Malta&hl=it"
-  }
- },
- "hotel|cracovia|2027-01-29|2027-02-01": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:38+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Hotel ..",
-   "stars": 3,
-   "rating": 4.3,
-   "reviews": 542,
-   "total_eur": 119.0,
-   "link": "http://kosmopolita.com.pl/"
-  }
- },
- "apartment|cracovia|2027-01-29|2027-02-01": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:40+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Fantastic Inn Kraków - B7",
-   "stars": 0,
-   "rating": 4.562295,
-   "reviews": 61,
-   "total_eur": 99.0,
-   "link": "https://www.google.com/travel/search?q=Fantastic%20Inn%20Krak%C3%B3w%20-%20B7%20Cracovia&hl=it"
-  }
- },
- "hotel|barcellona|2027-02-19|2027-02-22": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:42+00:00",
-  "stay": null
- },
- "apartment|barcellona|2027-02-19|2027-02-22": {
-  "searched": "2026-12-13",
-  "at": "2026-12-13T20:22:47+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Double room",
-   "stars": 0,
-   "rating": 4.4,
-   "reviews": 101,
-   "total_eur": 243.0,
-   "link": "https://beds24.com/booking.php?propid=251661&sr1-best=1&apisource=58&referer=googlehpa"
-  }
- },
  "hotel|malaga|2027-01-22|2027-01-25": {
   "searched": "2026-12-14",
   "at": "2026-12-14T23:11:22+00:00",
@@ -276,5 +206,49 @@
    "total_eur": 208.0,
    "link": "https://www.google.com/travel/search?q=Sunny%20two%20room%20apartment%2C%20Baneasa%2C%20Petrom%20City%2C%20Free%20wi-fi%20and%20underground%20parking%20Bucarest%20Baneasa&hl=it"
   }
+ },
+ "hotel|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-17",
+  "at": "2026-12-17T11:59:52+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "B&B HOTEL Toulouse Université",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 1078,
+   "total_eur": 145.0,
+   "link": "https://www.hotel-bb.com/fr/hotel/toulouse-universite?utm_source=googlemaps&utm_medium=fichehotel&utm_campaign=yext"
+  }
+ },
+ "apartment|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-17",
+  "at": "2026-12-17T11:59:53+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Charmant Studio Refait à Neuf, au Pied du Métro et du Tramway",
+   "stars": 0,
+   "rating": 4.3,
+   "reviews": 98,
+   "total_eur": 140.0,
+   "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
+  }
+ },
+ "hotel|bucarest henri coandă|2027-04-09|2027-04-12": {
+  "searched": "2026-12-17",
+  "at": "2026-12-17T11:59:55+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Vienna House Easy by Wyndham Airport Bucharest",
+   "stars": 4,
+   "rating": 4.4,
+   "reviews": 2703,
+   "total_eur": 197.0,
+   "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
+  }
+ },
+ "apartment|bucarest henri coandă|2027-04-09|2027-04-12": {
+  "searched": "2026-12-17",
+  "at": "2026-12-17T11:59:56+00:00",
+  "stay": null
  }
 }
