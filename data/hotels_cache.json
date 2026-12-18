@@ -1,56 +1,4 @@
 {
- "hotel|malaga|2027-01-22|2027-01-25": {
-  "searched": "2026-12-14",
-  "at": "2026-12-14T23:11:22+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "BLUESEA Calabahía",
-   "stars": 4,
-   "rating": 4.0,
-   "reviews": 1801,
-   "total_eur": 104.0,
-   "link": "https://www.blueseahotels.com/hoteles/costa-del-sol/rincon-de-la-victoria/bluesea-calabahia/?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=BLUESEACalaBahia"
-  }
- },
- "apartment|malaga|2027-01-22|2027-01-25": {
-  "searched": "2026-12-14",
-  "at": "2026-12-14T23:11:23+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Málaga Lodge Guesthouse",
-   "stars": 0,
-   "rating": 4.3236165,
-   "reviews": 636,
-   "total_eur": 150.0,
-   "link": "https://www.google.com/travel/search?q=M%C3%A1laga%20Lodge%20Guesthouse%20Malaga&hl=it"
-  }
- },
- "hotel|cluj-napoca|2027-04-02|2027-04-05": {
-  "searched": "2026-12-14",
-  "at": "2026-12-14T23:11:25+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Mozart Apartments",
-   "stars": 3,
-   "rating": 4.7,
-   "reviews": 88,
-   "total_eur": 99.0,
-   "link": "https://www.google.com/travel/search?q=Mozart%20Apartments%20Cluj-Napoca&hl=it"
-  }
- },
- "apartment|cluj-napoca|2027-04-02|2027-04-05": {
-  "searched": "2026-12-14",
-  "at": "2026-12-14T23:11:27+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Central Nook With Stadium Vista",
-   "stars": 0,
-   "rating": 4.5,
-   "reviews": 57,
-   "total_eur": 90.0,
-   "link": "https://www.booking.com/hotel/ro/central-nook-with-stadium-vista.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10482910&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10482910_grp-2_gendate-20261209"
-  }
- },
  "hotel|malta|2027-01-29|2027-02-01": {
   "searched": "2026-12-16",
   "at": "2026-12-16T01:51:33+00:00",
@@ -249,6 +197,76 @@
  "apartment|bucarest henri coandă|2027-04-09|2027-04-12": {
   "searched": "2026-12-17",
   "at": "2026-12-17T11:59:56+00:00",
+  "stay": null
+ },
+ "hotel|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:33+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "ALBJONA GUESTHOUSE",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 81,
+   "total_eur": 85.0,
+   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
+  }
+ },
+ "apartment|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:34+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "New Boulevard Living - Studio B",
+   "stars": 0,
+   "rating": 4.7,
+   "reviews": 38,
+   "total_eur": 81.0,
+   "link": "https://www.booking.com/hotel/al/new-boulevard-living.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14403231&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14403231_grp-3_gendate-20261215"
+  }
+ },
+ "hotel|bratislava|2027-02-05|2027-02-08": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:36+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Mamaison Residence Sulekova Bratislava",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 671,
+   "total_eur": 193.0,
+   "link": "https://www.mamaisonsulekova.com/"
+  }
+ },
+ "apartment|bratislava|2027-02-05|2027-02-08": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:37+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "WHITE APARTMENT, Kraskova 2, BRATISLAVA",
+   "stars": 0,
+   "rating": 4.55,
+   "reviews": 16,
+   "total_eur": 166.0,
+   "link": "https://www.google.com/travel/search?q=WHITE%20APARTMENT%2C%20Kraskova%202%2C%20BRATISLAVA%20Bratislava&hl=it"
+  }
+ },
+ "hotel|varsavia|2027-01-08|2027-01-11": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:39+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Media Park Apartamenty",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 559,
+   "total_eur": 115.0,
+   "link": "http://apartamentymp.pl/"
+  }
+ },
+ "apartment|varsavia|2027-01-08|2027-01-11": {
+  "searched": "2026-12-18",
+  "at": "2026-12-18T11:41:40+00:00",
   "stay": null
  }
 }
