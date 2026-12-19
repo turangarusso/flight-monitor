@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:41:40Z",
+ "updated": "2026-12-19T11:06:31Z",
  "packages": [
   {
    "source": "ryanair",
@@ -1088,9 +1088,9 @@
     "total_eur": 113.0,
     "link": "https://www.google.com/travel/search?q=Your%20Basic%20Lodging%20Gozo%20Malta&hl=it"
    },
-   "stay_found": "2026-12-16",
+   "stay_found": "2026-12-19",
    "first_found": "2026-11-14",
-   "found": "2026-12-16"
+   "found": "2026-12-19"
   },
   {
    "source": "wizzair",
@@ -2007,25 +2007,25 @@
    "flag": "🇷🇴",
    "hotel": {
     "kind": "hotel",
-    "name": "Mozart Apartments",
-    "stars": 3,
-    "rating": 4.7,
-    "reviews": 88,
-    "total_eur": 99.0,
-    "link": "https://www.google.com/travel/search?q=Mozart%20Apartments%20Cluj-Napoca&hl=it"
+    "name": "Elena Haus",
+    "stars": 4,
+    "rating": 4.3,
+    "reviews": 62,
+    "total_eur": 89.0,
+    "link": "http://www.elena_haus.ro/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Central Nook With Stadium Vista",
+    "name": "Casa Rezidentiala Pasteur - Studio - Semi-basement",
     "stars": 0,
-    "rating": 4.5,
-    "reviews": 57,
-    "total_eur": 90.0,
-    "link": "https://www.booking.com/hotel/ro/central-nook-with-stadium-vista.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10482910&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10482910_grp-2_gendate-20261209"
+    "rating": 4.781746,
+    "reviews": 63,
+    "total_eur": 85.0,
+    "link": "https://www.google.com/travel/search?q=Casa%20Rezidentiala%20Pasteur%20-%20Studio%20-%20Semi-basement%20Cluj-Napoca&hl=it"
    },
-   "stay_found": "2026-12-14",
+   "stay_found": "2026-12-19",
    "first_found": "2026-12-06",
-   "found": "2026-12-14"
+   "found": "2026-12-19"
   },
   {
    "source": "wizzair",

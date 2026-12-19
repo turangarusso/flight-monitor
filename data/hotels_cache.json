@@ -268,5 +268,41 @@
   "searched": "2026-12-18",
   "at": "2026-12-18T11:41:40+00:00",
   "stay": null
+ },
+ "hotel|barcellona|2027-01-22|2027-01-25": {
+  "searched": "2026-12-19",
+  "at": "2026-12-19T11:06:26+00:00",
+  "stay": null
+ },
+ "apartment|barcellona|2027-01-22|2027-01-25": {
+  "searched": "2026-12-19",
+  "at": "2026-12-19T11:06:28+00:00",
+  "stay": null
+ },
+ "hotel|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2026-12-19",
+  "at": "2026-12-19T11:06:30+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Elena Haus",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 62,
+   "total_eur": 89.0,
+   "link": "http://www.elena_haus.ro/"
+  }
+ },
+ "apartment|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2026-12-19",
+  "at": "2026-12-19T11:06:31+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Casa Rezidentiala Pasteur - Studio - Semi-basement",
+   "stars": 0,
+   "rating": 4.781746,
+   "reviews": 63,
+   "total_eur": 85.0,
+   "link": "https://www.google.com/travel/search?q=Casa%20Rezidentiala%20Pasteur%20-%20Studio%20-%20Semi-basement%20Cluj-Napoca&hl=it"
+  }
  }
 }
