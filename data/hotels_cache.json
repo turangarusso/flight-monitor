@@ -1,48 +1,4 @@
 {
- "hotel|tolosa|2027-01-22|2027-01-25": {
-  "searched": "2026-12-17",
-  "at": "2026-12-17T11:59:52+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "B&B HOTEL Toulouse Université",
-   "stars": 3,
-   "rating": 4.0,
-   "reviews": 1078,
-   "total_eur": 145.0,
-   "link": "https://www.hotel-bb.com/fr/hotel/toulouse-universite?utm_source=googlemaps&utm_medium=fichehotel&utm_campaign=yext"
-  }
- },
- "apartment|tolosa|2027-01-22|2027-01-25": {
-  "searched": "2026-12-17",
-  "at": "2026-12-17T11:59:53+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Charmant Studio Refait à Neuf, au Pied du Métro et du Tramway",
-   "stars": 0,
-   "rating": 4.3,
-   "reviews": 98,
-   "total_eur": 140.0,
-   "link": "https://www.google.com/travel/search?q=Charmant%20Studio%20Refait%20%C3%A0%20Neuf%2C%20au%20Pied%20du%20M%C3%A9tro%20et%20du%20Tramway%20Tolosa&hl=it"
-  }
- },
- "hotel|bucarest henri coandă|2027-04-09|2027-04-12": {
-  "searched": "2026-12-17",
-  "at": "2026-12-17T11:59:55+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Vienna House Easy by Wyndham Airport Bucharest",
-   "stars": 4,
-   "rating": 4.4,
-   "reviews": 2703,
-   "total_eur": 197.0,
-   "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
-  }
- },
- "apartment|bucarest henri coandă|2027-04-09|2027-04-12": {
-  "searched": "2026-12-17",
-  "at": "2026-12-17T11:59:56+00:00",
-  "stay": null
- },
  "hotel|tirana|2027-01-15|2027-01-18": {
   "searched": "2026-12-18",
   "at": "2026-12-18T11:41:33+00:00",
@@ -225,6 +181,58 @@
    "reviews": 178,
    "total_eur": 108.0,
    "link": "https://www.booking.com/hotel/pl/przytulne-studio-z-parkingiem-katowice.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12168619&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12168619_grp-3_gendate-20261216"
+  }
+ },
+ "hotel|bucarest baneasa|2027-04-09|2027-04-12": {
+  "searched": "2026-12-21",
+  "at": "2026-12-21T13:22:19+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "M-Point Motel",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 86,
+   "total_eur": 129.0,
+   "link": "https://www.google.com/travel/search?q=M-Point%20Motel%20Bucarest%20Baneasa&hl=it"
+  }
+ },
+ "apartment|bucarest baneasa|2027-04-09|2027-04-12": {
+  "searched": "2026-12-21",
+  "at": "2026-12-21T13:22:21+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "LEX Apartments",
+   "stars": 0,
+   "rating": 4.8,
+   "reviews": 96,
+   "total_eur": 216.0,
+   "link": "https://www.booking.com/hotel/ro/lex-apartment-13.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12355633&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12355633_grp-1_gendate-20261216"
+  }
+ },
+ "hotel|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-21",
+  "at": "2026-12-21T13:22:23+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "B&B HOTEL Toulouse Université",
+   "stars": 3,
+   "rating": 4.0,
+   "reviews": 1079,
+   "total_eur": 157.0,
+   "link": "https://www.hotel-bb.com/fr/hotel/toulouse-universite?utm_source=googlemaps&utm_medium=fichehotel&utm_campaign=yext"
+  }
+ },
+ "apartment|tolosa|2027-01-22|2027-01-25": {
+  "searched": "2026-12-21",
+  "at": "2026-12-21T13:22:24+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Les Minimes lumiere 15min gare et canal du midi",
+   "stars": 0,
+   "rating": 4.5,
+   "reviews": 38,
+   "total_eur": 171.0,
+   "link": "https://locations-ockeys.holidayfuture.com/listings/482337?googleVR=1&utm_source=google&utm_medium=vacation_rentals"
   }
  }
 }
