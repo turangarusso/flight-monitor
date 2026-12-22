@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:22:24Z",
+ "updated": "2026-12-22T13:02:06Z",
  "packages": [
   {
    "source": "ryanair",
@@ -344,7 +344,7 @@
    "dest_city": "Bratislava",
    "out_date": "2027-01-15",
    "in_date": "2027-01-18",
-   "price_pp": 45.98,
+   "price_pp": 30.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=BTS&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-15&tpEndDate=2027-01-18&tpOriginIata=NAP&tpDestinationIata=BTS",
    "out_dep": "2027-01-15T06:40:00",
    "out_arr": "2027-01-15T08:20:00",
@@ -355,25 +355,17 @@
    "flag": "🇸🇰",
    "hotel": {
     "kind": "hotel",
-    "name": "Hotel Color",
+    "name": "Villa Bea",
     "stars": 3,
-    "rating": 4.3,
-    "reviews": 1380,
-    "total_eur": 180.0,
-    "link": "https://www.hotelcolor.sk/"
+    "rating": 4.5,
+    "reviews": 117,
+    "total_eur": 184.0,
+    "link": "http://www.villabea.sk/"
    },
-   "apartment": {
-    "kind": "apartment",
-    "name": "Apartmány Bratislava - Apartment Zahradnicka 11",
-    "stars": 0,
-    "rating": 4.75,
-    "reviews": 16,
-    "total_eur": 168.0,
-    "link": "https://www.google.com/travel/search?q=Apartm%C3%A1ny%20Bratislava%20-%20Apartment%20Zahradnicka%2011%20Bratislava&hl=it"
-   },
-   "stay_found": "2026-11-21",
+   "apartment": null,
+   "stay_found": "2026-12-22",
    "first_found": "2026-11-03",
-   "found": "2026-11-21"
+   "found": "2026-12-22"
   },
   {
    "source": "ryanair",
@@ -525,11 +517,11 @@
     "rating": 4.7,
     "reviews": 38,
     "total_eur": 81.0,
-    "link": "https://www.booking.com/hotel/al/new-boulevard-living.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14403231&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14403231_grp-3_gendate-20261215"
+    "link": "https://www.booking.com/hotel/al/new-boulevard-living.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14403231&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14403231_grp-3_gendate-20261219"
    },
-   "stay_found": "2026-12-21",
+   "stay_found": "2026-12-22",
    "first_found": "2026-10-27",
-   "found": "2026-12-21"
+   "found": "2026-12-22"
   },
   {
    "source": "ryanair",
@@ -2096,14 +2088,22 @@
     "name": "Vienna House Easy by Wyndham Airport Bucharest",
     "stars": 4,
     "rating": 4.4,
-    "reviews": 2703,
+    "reviews": 2707,
     "total_eur": 197.0,
     "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
    },
-   "apartment": null,
-   "stay_found": "2026-12-17",
+   "apartment": {
+    "kind": "apartment",
+    "name": "Blue Condo Otopeni",
+    "stars": 0,
+    "rating": 4.6,
+    "reviews": 222,
+    "total_eur": 135.0,
+    "link": "https://www.booking.com/hotel/ro/blue-condo-otopeni.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12181490&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12181490_grp-2_gendate-20261219"
+   },
+   "stay_found": "2026-12-22",
    "first_found": "2026-12-17",
-   "found": "2026-12-17"
+   "found": "2026-12-22"
   }
  ]
 }

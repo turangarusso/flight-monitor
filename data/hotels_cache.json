@@ -1,74 +1,4 @@
 {
- "hotel|tirana|2027-01-15|2027-01-18": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:33+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "ALBJONA GUESTHOUSE",
-   "stars": 3,
-   "rating": 4.4,
-   "reviews": 81,
-   "total_eur": 85.0,
-   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
-  }
- },
- "apartment|tirana|2027-01-15|2027-01-18": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:34+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "New Boulevard Living - Studio B",
-   "stars": 0,
-   "rating": 4.7,
-   "reviews": 38,
-   "total_eur": 81.0,
-   "link": "https://www.booking.com/hotel/al/new-boulevard-living.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14403231&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14403231_grp-3_gendate-20261215"
-  }
- },
- "hotel|bratislava|2027-02-05|2027-02-08": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:36+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Mamaison Residence Sulekova Bratislava",
-   "stars": 4,
-   "rating": 4.3,
-   "reviews": 671,
-   "total_eur": 193.0,
-   "link": "https://www.mamaisonsulekova.com/"
-  }
- },
- "apartment|bratislava|2027-02-05|2027-02-08": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:37+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "WHITE APARTMENT, Kraskova 2, BRATISLAVA",
-   "stars": 0,
-   "rating": 4.55,
-   "reviews": 16,
-   "total_eur": 166.0,
-   "link": "https://www.google.com/travel/search?q=WHITE%20APARTMENT%2C%20Kraskova%202%2C%20BRATISLAVA%20Bratislava&hl=it"
-  }
- },
- "hotel|varsavia|2027-01-08|2027-01-11": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:39+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Media Park Apartamenty",
-   "stars": 4,
-   "rating": 4.3,
-   "reviews": 559,
-   "total_eur": 115.0,
-   "link": "http://apartamentymp.pl/"
-  }
- },
- "apartment|varsavia|2027-01-08|2027-01-11": {
-  "searched": "2026-12-18",
-  "at": "2026-12-18T11:41:40+00:00",
-  "stay": null
- },
  "hotel|barcellona|2027-01-22|2027-01-25": {
   "searched": "2026-12-19",
   "at": "2026-12-19T11:06:26+00:00",
@@ -234,5 +164,75 @@
    "total_eur": 171.0,
    "link": "https://locations-ockeys.holidayfuture.com/listings/482337?googleVR=1&utm_source=google&utm_medium=vacation_rentals"
   }
+ },
+ "hotel|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:01:53+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "ALBJONA GUESTHOUSE",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 81,
+   "total_eur": 85.0,
+   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
+  }
+ },
+ "apartment|tirana|2027-01-15|2027-01-18": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:01:54+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "New Boulevard Living - Studio B",
+   "stars": 0,
+   "rating": 4.7,
+   "reviews": 38,
+   "total_eur": 81.0,
+   "link": "https://www.booking.com/hotel/al/new-boulevard-living.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14403231&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14403231_grp-3_gendate-20261219"
+  }
+ },
+ "hotel|bucarest henri coandă|2027-04-09|2027-04-12": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:01:56+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Vienna House Easy by Wyndham Airport Bucharest",
+   "stars": 4,
+   "rating": 4.4,
+   "reviews": 2707,
+   "total_eur": 197.0,
+   "link": "https://www.wyndhamhotels.com/vienna-house/otopeni-romania/vienna-house-easy-airport-bucharest?CID=LC:6qt7c54dekbf1g7:57417&iata=00093796"
+  }
+ },
+ "apartment|bucarest henri coandă|2027-04-09|2027-04-12": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:01:57+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Blue Condo Otopeni",
+   "stars": 0,
+   "rating": 4.6,
+   "reviews": 222,
+   "total_eur": 135.0,
+   "link": "https://www.booking.com/hotel/ro/blue-condo-otopeni.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12181490&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12181490_grp-2_gendate-20261219"
+  }
+ },
+ "hotel|bratislava|2027-01-15|2027-01-18": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:02:03+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Villa Bea",
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 117,
+   "total_eur": 184.0,
+   "link": "http://www.villabea.sk/"
+  }
+ },
+ "apartment|bratislava|2027-01-15|2027-01-18": {
+  "searched": "2026-12-22",
+  "at": "2026-12-22T13:02:06+00:00",
+  "stay": null
  }
 }
