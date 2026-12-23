@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:02:06Z",
+ "updated": "2026-12-23T12:39:56Z",
  "packages": [
   {
    "source": "ryanair",
@@ -313,7 +313,7 @@
    "dest_city": "Varsavia",
    "out_date": "2027-01-08",
    "in_date": "2027-01-11",
-   "price_pp": 51.88,
+   "price_pp": 39.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-11&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=WAW&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-08&tpEndDate=2027-01-11&tpOriginIata=NAP&tpDestinationIata=WAW",
    "out_dep": "2027-01-08T06:40:00",
    "out_arr": "2027-01-08T09:00:00",
@@ -324,17 +324,17 @@
    "flag": "🇵🇱",
    "hotel": {
     "kind": "hotel",
-    "name": "Media Park Apartamenty",
-    "stars": 4,
-    "rating": 4.3,
-    "reviews": 559,
-    "total_eur": 115.0,
-    "link": "http://apartamentymp.pl/"
+    "name": "Sound Garden Hotel",
+    "stars": 3,
+    "rating": 4.4,
+    "reviews": 5319,
+    "total_eur": 107.0,
+    "link": "http://www.soundgardenhotel.pl/"
    },
    "apartment": null,
-   "stay_found": "2026-12-18",
+   "stay_found": "2026-12-23",
    "first_found": "2026-12-05",
-   "found": "2026-12-18"
+   "found": "2026-12-23"
   },
   {
    "source": "ryanair",
@@ -344,7 +344,7 @@
    "dest_city": "Bratislava",
    "out_date": "2027-01-15",
    "in_date": "2027-01-18",
-   "price_pp": 30.98,
+   "price_pp": 29.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=BTS&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-15&tpEndDate=2027-01-18&tpOriginIata=NAP&tpDestinationIata=BTS",
    "out_dep": "2027-01-15T06:40:00",
    "out_arr": "2027-01-15T08:20:00",
@@ -363,9 +363,9 @@
     "link": "http://www.villabea.sk/"
    },
    "apartment": null,
-   "stay_found": "2026-12-22",
+   "stay_found": "2026-12-23",
    "first_found": "2026-11-03",
-   "found": "2026-12-22"
+   "found": "2026-12-23"
   },
   {
    "source": "ryanair",
@@ -1053,7 +1053,7 @@
    "dest_city": "Malta",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 29.98,
+   "price_pp": 36.85,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=MLA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=MLA",
    "out_dep": "2027-01-29T15:30:00",
    "out_arr": "2027-01-29T16:45:00",
@@ -1067,22 +1067,22 @@
     "name": "Hotel VIU57",
     "stars": 3,
     "rating": 4.5,
-    "reviews": 581,
+    "reviews": 585,
     "total_eur": 74.0,
     "link": "https://viu57.com/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Your Basic Lodging Gozo",
+    "name": "The San Anton Hotel - Double or Twin Room",
     "stars": 0,
-    "rating": 4.425301,
-    "reviews": 83,
-    "total_eur": 113.0,
-    "link": "https://www.google.com/travel/search?q=Your%20Basic%20Lodging%20Gozo%20Malta&hl=it"
+    "rating": 4.6,
+    "reviews": 16,
+    "total_eur": 122.0,
+    "link": "https://www.google.com/travel/search?q=The%20San%20Anton%20Hotel%20-%20Double%20or%20Twin%20Room%20Malta&hl=it"
    },
-   "stay_found": "2026-12-19",
+   "stay_found": "2026-12-23",
    "first_found": "2026-11-14",
-   "found": "2026-12-19"
+   "found": "2026-12-23"
   },
   {
    "source": "wizzair",
