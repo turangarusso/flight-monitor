@@ -1,82 +1,4 @@
 {
- "hotel|tirana|2027-02-19|2027-02-22": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:08+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "ALBJONA GUESTHOUSE",
-   "stars": 3,
-   "rating": 4.4,
-   "reviews": 81,
-   "total_eur": 85.0,
-   "link": "https://www.hotelsalbanian.com/albjona-guesthouse/"
-  }
- },
- "apartment|tirana|2027-02-19|2027-02-22": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:09+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "V-Appartment - One-Bedroom Apartment",
-   "stars": 0,
-   "rating": 4.8,
-   "reviews": 16,
-   "total_eur": 78.0,
-   "link": "https://www.google.com/travel/search?q=V-Appartment%20-%20One-Bedroom%20Apartment%20Tirana&hl=it"
-  }
- },
- "hotel|skopje|2027-01-15|2027-01-18": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:10+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "HOTEL \"ULTRA STAR\"",
-   "stars": 3,
-   "rating": 4.3,
-   "reviews": 255,
-   "total_eur": 90.0,
-   "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
-  }
- },
- "apartment|skopje|2027-01-15|2027-01-18": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:12+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Skopje Studio with Mountain view Balcony and Free Parking",
-   "stars": 0,
-   "rating": 4.6,
-   "reviews": 41,
-   "total_eur": 75.0,
-   "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261216"
-  }
- },
- "hotel|katowice|2027-02-12|2027-02-15": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:13+00:00",
-  "stay": {
-   "kind": "hotel",
-   "name": "Hotel Diament",
-   "stars": 3,
-   "rating": 4.4,
-   "reviews": 1276,
-   "total_eur": 123.0,
-   "link": "https://www.hotelediament.pl/hotele/hotel-diament-spodek/"
-  }
- },
- "apartment|katowice|2027-02-12|2027-02-15": {
-  "searched": "2026-12-20",
-  "at": "2026-12-20T11:10:14+00:00",
-  "stay": {
-   "kind": "apartment",
-   "name": "Przytulne Studio 4 z parkingiem",
-   "stars": 0,
-   "rating": 4.6,
-   "reviews": 178,
-   "total_eur": 108.0,
-   "link": "https://www.booking.com/hotel/pl/przytulne-studio-z-parkingiem-katowice.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-12168619&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-12168619_grp-3_gendate-20261216"
-  }
- },
  "hotel|bucarest baneasa|2027-04-09|2027-04-12": {
   "searched": "2026-12-21",
   "at": "2026-12-21T13:22:19+00:00",
@@ -241,6 +163,24 @@
    "reviews": 16,
    "total_eur": 122.0,
    "link": "https://www.google.com/travel/search?q=The%20San%20Anton%20Hotel%20-%20Double%20or%20Twin%20Room%20Malta&hl=it"
+  }
+ },
+ "hotel|barcellona|2027-01-29|2027-02-01": {
+  "searched": "2026-12-24",
+  "at": "2026-12-24T12:49:31+00:00",
+  "stay": null
+ },
+ "apartment|barcellona|2027-01-29|2027-02-01": {
+  "searched": "2026-12-24",
+  "at": "2026-12-24T12:49:33+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Apartment | Near Barcelona Cathedral",
+   "stars": 0,
+   "rating": 4.65,
+   "reviews": 18,
+   "total_eur": 215.0,
+   "link": "https://www.e-domizil.de/search/53cf9108e218d?id=683800b293ba1e71@f@s&adword=edom_gvf/DE/683800b293ba1e71/ct=s/n-a/n-a/53cf9108e218d&utm_source=gvf&ghf_acc=edom_gvf&gValidation=false"
   }
  }
 }
