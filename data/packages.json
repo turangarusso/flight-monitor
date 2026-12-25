@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:49:33Z",
+ "updated": "2026-12-25T12:34:48Z",
  "packages": [
   {
    "source": "ryanair",
@@ -1084,7 +1084,7 @@
    "dest_city": "Malta",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 36.85,
+   "price_pp": 29.98,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=MLA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=MLA",
    "out_dep": "2027-01-29T15:30:00",
    "out_arr": "2027-01-29T16:45:00",
@@ -1111,9 +1111,9 @@
     "total_eur": 122.0,
     "link": "https://www.google.com/travel/search?q=The%20San%20Anton%20Hotel%20-%20Double%20or%20Twin%20Room%20Malta&hl=it"
    },
-   "stay_found": "2026-12-23",
+   "stay_found": "2026-12-25",
    "first_found": "2026-11-14",
-   "found": "2026-12-23"
+   "found": "2026-12-25"
   },
   {
    "source": "wizzair",
