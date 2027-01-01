@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:00:33Z",
+ "updated": "2027-01-01T13:59:17Z",
  "packages": [
   {
    "source": "ryanair",
@@ -1193,7 +1193,7 @@
    "dest_city": "Tirana",
    "out_date": "2027-01-29",
    "in_date": "2027-02-01",
-   "price_pp": 29.98,
+   "price_pp": 33.38,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=TIA&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-01-29&tpEndDate=2027-02-01&tpOriginIata=NAP&tpDestinationIata=TIA",
    "out_dep": "2027-01-29T11:15:00",
    "out_arr": "2027-01-29T12:30:00",
@@ -1204,25 +1204,25 @@
    "flag": "🇦🇱",
    "hotel": {
     "kind": "hotel",
-    "name": "Allure Boutique Hotel",
-    "stars": 4,
+    "name": "Artistic Tirana Guesthouse",
+    "stars": 3,
     "rating": 4.3,
-    "reviews": 220,
-    "total_eur": 96.0,
-    "link": "http://www.hotel-allure.al/"
+    "reviews": 184,
+    "total_eur": 98.0,
+    "link": "http://www.tiranabnb.com/"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Villa Miceli",
+    "name": "Ulliri",
     "stars": 0,
-    "rating": 4.45,
-    "reviews": 128,
-    "total_eur": 63.0,
-    "link": "https://www.booking.com/hotel/al/fatbardha-miceli.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13359978&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13359978_grp-2_gendate-20261213"
+    "rating": 4.35,
+    "reviews": 341,
+    "total_eur": 68.0,
+    "link": "https://www.booking.com/hotel/al/ulliri.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10076408&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10076408_grp-0_gendate-20261227"
    },
-   "stay_found": "2026-12-16",
+   "stay_found": "2027-01-01",
    "first_found": "2026-10-26",
-   "found": "2026-12-16"
+   "found": "2027-01-01"
   },
   {
    "source": "wizzair",
@@ -1441,6 +1441,45 @@
    "stay_found": "2026-12-18",
    "first_found": "2026-12-18",
    "found": "2026-12-18"
+  },
+  {
+   "source": "ryanair",
+   "airline": "Ryanair",
+   "origin": "NAP",
+   "dest": "KRK",
+   "dest_city": "Cracovia",
+   "out_date": "2027-02-05",
+   "in_date": "2027-02-07",
+   "price_pp": 64.86,
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-05&dateIn=2027-02-07&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=KRK&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-02-05&tpEndDate=2027-02-07&tpOriginIata=NAP&tpDestinationIata=KRK",
+   "out_dep": "2027-02-05T15:25:00",
+   "out_arr": "2027-02-05T17:25:00",
+   "in_dep": "2027-02-07T14:30:00",
+   "in_arr": "2027-02-07T16:35:00",
+   "country_code": "PL",
+   "country_name": "Polonia",
+   "flag": "🇵🇱",
+   "hotel": {
+    "kind": "hotel",
+    "name": "Hotel Delta",
+    "stars": 3,
+    "rating": 4.1,
+    "reviews": 323,
+    "total_eur": 88.0,
+    "link": "http://www.deltahotel.pl/"
+   },
+   "apartment": {
+    "kind": "apartment",
+    "name": "ULMA studio",
+    "stars": 0,
+    "rating": 4.6460004,
+    "reviews": 150,
+    "total_eur": 90.0,
+    "link": "https://www.google.com/travel/search?q=ULMA%20studio%20Cracovia&hl=it"
+   },
+   "stay_found": "2027-01-01",
+   "first_found": "2027-01-01",
+   "found": "2027-01-01"
   },
   {
    "source": "ryanair",
@@ -2027,7 +2066,7 @@
    "dest_city": "Cluj-Napoca",
    "out_date": "2027-04-02",
    "in_date": "2027-04-05",
-   "price_pp": 51.98,
+   "price_pp": 55.98,
    "link": "https://wizzair.com/it-it/booking/select-flight/NAP/CLJ/2027-04-02/2027-04-05/2/0/0/null",
    "out_dep": "2027-04-02T14:50:00",
    "out_arr": "2027-04-02T17:50:00",
@@ -2041,7 +2080,7 @@
     "name": "Elena Haus",
     "stars": 4,
     "rating": 4.3,
-    "reviews": 62,
+    "reviews": 63,
     "total_eur": 89.0,
     "link": "http://www.elena_haus.ro/"
    },
@@ -2051,12 +2090,12 @@
     "stars": 0,
     "rating": 4.781746,
     "reviews": 63,
-    "total_eur": 85.0,
+    "total_eur": 86.0,
     "link": "https://www.google.com/travel/search?q=Casa%20Rezidentiala%20Pasteur%20-%20Studio%20-%20Semi-basement%20Cluj-Napoca&hl=it"
    },
-   "stay_found": "2026-12-19",
+   "stay_found": "2027-01-01",
    "first_found": "2026-12-06",
-   "found": "2026-12-19"
+   "found": "2027-01-01"
   },
   {
    "source": "wizzair",

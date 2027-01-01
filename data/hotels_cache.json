@@ -1,1 +1,80 @@
-{}
+{
+ "hotel|tirana|2027-01-29|2027-02-01": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:04+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Artistic Tirana Guesthouse",
+   "stars": 3,
+   "rating": 4.3,
+   "reviews": 184,
+   "total_eur": 98.0,
+   "link": "http://www.tiranabnb.com/"
+  }
+ },
+ "apartment|tirana|2027-01-29|2027-02-01": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:05+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Ulliri",
+   "stars": 0,
+   "rating": 4.35,
+   "reviews": 341,
+   "total_eur": 68.0,
+   "link": "https://www.booking.com/hotel/al/ulliri.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10076408&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10076408_grp-0_gendate-20261227"
+  }
+ },
+ "hotel|cracovia|2027-02-05|2027-02-07": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:12+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Hotel Delta",
+   "stars": 3,
+   "rating": 4.1,
+   "reviews": 323,
+   "total_eur": 88.0,
+   "link": "http://www.deltahotel.pl/"
+  }
+ },
+ "apartment|cracovia|2027-02-05|2027-02-07": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:14+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "ULMA studio",
+   "stars": 0,
+   "rating": 4.6460004,
+   "reviews": 150,
+   "total_eur": 90.0,
+   "link": "https://www.google.com/travel/search?q=ULMA%20studio%20Cracovia&hl=it"
+  }
+ },
+ "hotel|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:15+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Elena Haus",
+   "stars": 4,
+   "rating": 4.3,
+   "reviews": 63,
+   "total_eur": 89.0,
+   "link": "http://www.elena_haus.ro/"
+  }
+ },
+ "apartment|cluj-napoca|2027-04-02|2027-04-05": {
+  "searched": "2027-01-01",
+  "at": "2027-01-01T13:59:16+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Casa Rezidentiala Pasteur - Studio - Semi-basement",
+   "stars": 0,
+   "rating": 4.781746,
+   "reviews": 63,
+   "total_eur": 86.0,
+   "link": "https://www.google.com/travel/search?q=Casa%20Rezidentiala%20Pasteur%20-%20Studio%20-%20Semi-basement%20Cluj-Napoca&hl=it"
+  }
+ }
+}
