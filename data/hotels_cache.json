@@ -76,5 +76,57 @@
    "total_eur": 86.0,
    "link": "https://www.google.com/travel/search?q=Casa%20Rezidentiala%20Pasteur%20-%20Studio%20-%20Semi-basement%20Cluj-Napoca&hl=it"
   }
+ },
+ "hotel|skopje|2027-01-15|2027-01-18": {
+  "searched": "2027-01-02",
+  "at": "2027-01-02T12:35:11+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Hotel Andalus",
+   "stars": 4,
+   "rating": 4.0,
+   "reviews": 187,
+   "total_eur": 74.0,
+   "link": "https://www.google.com/travel/search?q=Hotel%20Andalus%20Skopje&hl=it"
+  }
+ },
+ "apartment|skopje|2027-01-15|2027-01-18": {
+  "searched": "2027-01-02",
+  "at": "2027-01-02T12:35:12+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Studio apartment K4",
+   "stars": 0,
+   "rating": 4.85,
+   "reviews": 16,
+   "total_eur": 69.0,
+   "link": "https://www.booking.com/hotel/mk/studio-apartment-k4.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11304819&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11304819_grp-3_gendate-20261227"
+  }
+ },
+ "hotel|katowice|2027-03-05|2027-03-08": {
+  "searched": "2027-01-02",
+  "at": "2027-01-02T12:35:13+00:00",
+  "stay": {
+   "kind": "hotel",
+   "name": "Campanile Katowice",
+   "stars": 3,
+   "rating": 4.1,
+   "reviews": 1655,
+   "total_eur": 130.0,
+   "link": "https://katowice.campanile.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google"
+  }
+ },
+ "apartment|katowice|2027-03-05|2027-03-08": {
+  "searched": "2027-01-02",
+  "at": "2027-01-02T12:35:15+00:00",
+  "stay": {
+   "kind": "apartment",
+   "name": "Irys 1",
+   "stars": 0,
+   "rating": 4.5,
+   "reviews": 16,
+   "total_eur": 116.0,
+   "link": "https://www.google.com/travel/search?q=Irys%201%20Katowice&hl=it"
+  }
  }
 }

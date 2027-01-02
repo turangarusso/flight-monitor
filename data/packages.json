@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:59:17Z",
+ "updated": "2027-01-02T12:35:15Z",
  "packages": [
   {
    "source": "ryanair",
@@ -464,25 +464,25 @@
    "flag": "🇲🇰",
    "hotel": {
     "kind": "hotel",
-    "name": "HOTEL \"ULTRA STAR\"",
-    "stars": 3,
-    "rating": 4.3,
-    "reviews": 255,
-    "total_eur": 90.0,
-    "link": "https://www.google.com/travel/search?q=HOTEL%20%22ULTRA%20STAR%22%20Skopje&hl=it"
+    "name": "Hotel Andalus",
+    "stars": 4,
+    "rating": 4.0,
+    "reviews": 187,
+    "total_eur": 74.0,
+    "link": "https://www.google.com/travel/search?q=Hotel%20Andalus%20Skopje&hl=it"
    },
    "apartment": {
     "kind": "apartment",
-    "name": "Skopje Studio with Mountain view Balcony and Free Parking",
+    "name": "Studio apartment K4",
     "stars": 0,
-    "rating": 4.6,
-    "reviews": 41,
-    "total_eur": 75.0,
-    "link": "https://www.booking.com/hotel/mk/skopje-studio-with-mountain-view-balcony-amp-parking-2.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14695919&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14695919_grp-3_gendate-20261216"
+    "rating": 4.85,
+    "reviews": 16,
+    "total_eur": 69.0,
+    "link": "https://www.booking.com/hotel/mk/studio-apartment-k4.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11304819&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11304819_grp-3_gendate-20261227"
    },
-   "stay_found": "2026-12-20",
+   "stay_found": "2027-01-02",
    "first_found": "2026-11-02",
-   "found": "2026-12-20"
+   "found": "2027-01-02"
   },
   {
    "source": "ryanair",
@@ -1220,9 +1220,9 @@
     "total_eur": 68.0,
     "link": "https://www.booking.com/hotel/al/ulliri.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10076408&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10076408_grp-0_gendate-20261227"
    },
-   "stay_found": "2027-01-01",
+   "stay_found": "2027-01-02",
    "first_found": "2026-10-26",
-   "found": "2027-01-01"
+   "found": "2027-01-02"
   },
   {
    "source": "wizzair",
@@ -1832,7 +1832,7 @@
    "dest_city": "Katowice",
    "out_date": "2027-03-05",
    "in_date": "2027-03-08",
-   "price_pp": 58.98,
+   "price_pp": 51.33,
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=2027-03-08&isConnectedFlight=false&isReturn=true&discount=0&originIata=NAP&destinationIata=KTW&tpAdults=2&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-03-05&tpEndDate=2027-03-08&tpOriginIata=NAP&tpDestinationIata=KTW",
    "out_dep": "2027-03-05T20:50:00",
    "out_arr": "2027-03-05T22:55:00",
@@ -1846,8 +1846,8 @@
     "name": "Campanile Katowice",
     "stars": 3,
     "rating": 4.1,
-    "reviews": 1651,
-    "total_eur": 155.0,
+    "reviews": 1655,
+    "total_eur": 130.0,
     "link": "https://katowice.campanile.com/fr-fr/?utm_content=partoo&utm_medium=seo-bgp&utm_source=google"
    },
    "apartment": {
@@ -1856,12 +1856,12 @@
     "stars": 0,
     "rating": 4.5,
     "reviews": 16,
-    "total_eur": 114.0,
+    "total_eur": 116.0,
     "link": "https://www.google.com/travel/search?q=Irys%201%20Katowice&hl=it"
    },
-   "stay_found": "2026-12-16",
+   "stay_found": "2027-01-02",
    "first_found": "2026-12-16",
-   "found": "2026-12-16"
+   "found": "2027-01-02"
   },
   {
    "source": "wizzair",
